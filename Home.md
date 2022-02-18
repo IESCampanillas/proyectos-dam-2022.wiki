@@ -18,7 +18,7 @@
 
 
 # Anteproyecto
-Se deberá presentar obligatoriamente un anteproyecto antes del día **6 de abril** donde se especifique, en términos generales, los objetivos del proyecto, temática, título, tecnología utilizada (Android|Ionic), mockup, etc. El proyecto no deberá comenzarse hasta obtener el visto bueno del equipo docente de 2DAM al anteproyecto presentado, para el cual deberán tenerse los siguientes aspectos:
+Se deberá presentar obligatoriamente un anteproyecto antes del **lunes 4 de abril** donde se especifique, en términos generales, los objetivos del proyecto, temática, título, tecnología utilizada (Android|Ionic), mockup, etc. El proyecto no deberá comenzarse hasta obtener el visto bueno del equipo docente de 2DAM al anteproyecto presentado, para el cual deberán tenerse los siguientes aspectos:
 
 * Se deberá crear un repositorio y enlazarlo (en orden alfabético) al índice general de proyectos de 2DAM de este curso.
 
