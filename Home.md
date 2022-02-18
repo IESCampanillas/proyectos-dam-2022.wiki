@@ -18,16 +18,7 @@
 
 
 # Anteproyecto
-Se deberá presentar obligatoriamente un anteproyecto antes del **lunes 4 de abril** donde se especifique, en términos generales, los objetivos del proyecto, temática, título, tecnología utilizada (Android|Ionic), mockup, etc. El proyecto no deberá comenzarse hasta obtener el visto bueno del equipo docente de 2DAM al anteproyecto presentado, para el cual deberán tenerse los siguientes aspectos:
-
-* Se deberá crear un repositorio y enlazarlo (en orden alfabético) al índice general de proyectos de 2DAM de este curso.
-
-* Debe haber un **mínimo 6 proyectos en Android nativo** y un **mínimo de 6 proyectos en Ionic**. Si hay conflicto, desempata la fecha y hora del último commit realizado en el índice de proyectos.
-
-* El que así lo desee, puede hacer las dos aplicaciones (nativa e híbrida), pero ambas deben cumplir los requisitos mínimos. Igualmente, si se desea, se pueden utilizar otras tecnologías para el desarrollo del proyecto, siempre que se también se presente una aplicación en Android o Ionic que cumplan los requisitos mínimos.
-
-* En el README de dicho repositorio se especificará la temática, tecnología, objetivos, mockup, etc.
-
+Se deberá presentar obligatoriamente un anteproyecto antes del **lunes 4 de abril** donde se especifique, en términos generales, los objetivos del proyecto, temática, título, tecnología utilizada (Android|Ionic) y un borrador de la aplicación. Si en el plazo de una semana, el profesorado de 2º DAM no se pone en contacto con el alumno para indicarle cualquier modificación, el alumno podrá proseguir con su proyecto.ra el cual deberán tenerse los siguientes aspectos:
 
 # Otros aspectos a tener en cuenta
 
