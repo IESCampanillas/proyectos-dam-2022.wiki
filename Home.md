@@ -18,7 +18,7 @@
 
 
 # Anteproyecto
-Se deberá presentar obligatoriamente un anteproyecto **antes del lunes 4 de abril** donde se especifique, en términos generales, los objetivos del proyecto, temática, título, tecnología utilizada (Android|Ionic) y un borrador de la aplicación. Si en el plazo de una semana, el profesorado de 2º DAM no se pone en contacto con el alumno para indicarle cualquier modificación, el alumno podrá proseguir con su proyecto.ra el cual deberán tenerse los siguientes aspectos:
+Se deberá presentar obligatoriamente un anteproyecto **antes del lunes 4 de abril** donde se especifique, en términos generales, los objetivos del proyecto, temática, título, tecnología utilizada (Android|Ionic) y un borrador de la aplicación. Si en el plazo de una semana, el profesorado de 2º DAM no se pone en contacto con el alumno para indicarle cualquier modificación, el alumno podrá proseguir con su proyecto.
 
 # Otros aspectos a tener en cuenta
 
