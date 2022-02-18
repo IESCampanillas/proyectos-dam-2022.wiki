@@ -18,7 +18,17 @@
 
 
 # Anteproyecto
-Se deberá presentar obligatoriamente un anteproyecto **antes del lunes 4 de abril** donde se especifique, en términos generales, los objetivos del proyecto, temática, título, tecnología utilizada (Android|Ionic) y un borrador de la aplicación. Si en el plazo de una semana, el profesorado de 2º DAM no se pone en contacto con el alumno para indicarle cualquier modificación, el alumno podrá proseguir con su proyecto.
+
+Se deberá presentar obligatoriamente un anteproyecto **antes del lunes 4 de abril** donde se especifique, en términos generales, los objetivos del proyecto, temática, título, tecnología utilizada (Android|Ionic) y un borrador de la aplicación. Si en el plazo de una semana, el profesorado de 2º DAM no ha reportado ninguna incidencia, el alumno podrá proseguir con su proyecto.
+
+# Revisión (checkpoint)
+
+Antes del **viernes, 13 de mayo**, los alumnos que estén desarrollando su proyecto final de ciclo, deberán subir obligatoriamente a GITHUB una primera versión funcional del proyecto, además de:
+
+* Código actualizado.
+* Histórico de cambios, bibliografía, etc., en el `README.md`
+* APK de la aplicación.
+* Vídeo explicativo, de no más de 5 minutos, donde se comente qué características de la aplicación se han desarrollado hasta la fecha, y que queda por completar.
 
 # Otros aspectos a tener en cuenta
 
