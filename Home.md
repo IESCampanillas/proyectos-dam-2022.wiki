@@ -34,11 +34,9 @@ Antes del **viernes, 13 de mayo**, los alumnos que estén desarrollando su proye
 
 * Se valorará positivamente la claridad, estructuración, eficiencia y comentarios del código.
 
-* Durante el período de realización del proyecto se realizará un checkpoint en fecha aún por determinar. 
-
-* La fecha de entrega de proyectos se publicará próximamente.
-
 * Cada exposición tendrá una duración de 10 minutos, de los cuales 5 serán para preguntas por parte del profesorado.
 
-* Durante el proceso de desarrollo, **obligatoriamente** deberá actualizarse el repositorio de Github semanalmente, indicando en el **README**, a modo de diario de trabajo, los avances que se han producido durante la semana en curso. Se deberán añadir: histórico de tareas realizadas, bibliografía utilizada, enlaces a tutoriales o documentación, esquemas de bases de datos, esquemas de diseño (mockups), etc.
+* El alumno deberá explicar por sí mismo el funcionamiento de la aplicación y no podrá apoyarse en vídeos autoexplicativos.
+
+* Durante el proceso de desarrollo, **obligatoriamente** deberá actualizarse el repositorio de Github semanalmente, indicando en el `README.md`, a modo de diario de trabajo, los avances que se han producido durante la semana en curso. Se deberán añadir: histórico de tareas realizadas, bibliografía utilizada, enlaces a tutoriales o documentación, esquemas de bases de datos, esquemas de diseño (borradores), etc.
 
