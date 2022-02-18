@@ -40,3 +40,5 @@ Antes del **viernes, 13 de mayo**, los alumnos que estén desarrollando su proye
 
 * Durante el proceso de desarrollo, **obligatoriamente** deberá actualizarse el repositorio de Github semanalmente, indicando en el `README.md`, a modo de diario de trabajo, los avances que se han producido durante la semana en curso. Se deberán añadir: histórico de tareas realizadas, bibliografía utilizada, enlaces a tutoriales o documentación, esquemas de bases de datos, esquemas de diseño (borradores), etc.
 
+* El alumno deberá acudir a la presentación del proyecto vestido correctamente (no se admitirá ropa excesivamente informal como chándal, chanclas, bañador, etc.)
+
