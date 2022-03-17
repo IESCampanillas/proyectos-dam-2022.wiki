@@ -1,6 +1,6 @@
-Incluir, a nivel funcional, aspectos teóricos vistos en SGE, como CRM, BI, facturación, toma de decisiones...etc. En este aspecto puede servir, por ejemplo: 
-* Gestión de compras, presupuestos, facturación (IVA u otros impuestos), inventario, aportando balances, gráficos o previsiones...
-* Gestión de clientes: todo aquello relacionados con la gestión del trato con el cliente. Workflow. Es decir un CRM adaptado al modelo de negocio. 
-* Información relevante y configurable de cara al usuario: Se ha puesto el ejemplo de una web inmobiliaria donde el usuario puede filtrar por criterios de precio, características, ubicación etc, y que también se presente un informe visual de por ejemplo, áreas en las que los pisos son más caros, hay más a la venta, están más solicitados, etc... 
-* Crear un sistema ERP global (Odoo) con el perfil de la empresa en cuestión, adaptando el personal, las ventas, el inventario, la gestión del proyecto, marketing, contactos, compras, gestión de ausencias, y cualquier otro módulo interesante para el proyecto.
-* Cualquier otro aspecto relacionado con los contenidos vistos en el módulo.
+I<a href="https://auth0.com/blog/using-python-flask-and-angular-to-build-modern-apps-part-1/" target="_blank"><img src="https://plataforma.josedomingo.org/pledin/cursos/python3/img/python.png" width="100" height="100" alt = "Integrando python en la web" /></a>
+***
+
+## Requisitos funcionales
+La idea no es tanto que hagáis una aplicación en Python como el hecho de que uséis su potencial como lenguaje así como sus librerías.
+En la imagen de python que hay en la cabecera de esta página, tenéis un enlace a una web (mini tutorial), dónde os explicarán como mezclar Python + Falsk (framework para el desarrollo web con Python) + Angular.
