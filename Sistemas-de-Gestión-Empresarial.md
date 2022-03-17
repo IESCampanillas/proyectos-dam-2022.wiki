@@ -4,3 +4,4 @@
 ## Requisitos funcionales
 La idea no es tanto que hagáis una aplicación en Python como el hecho de que uséis su potencial como lenguaje así como sus librerías.
 En la imagen de python que hay en la cabecera de esta página, tenéis un enlace a una web (mini tutorial), dónde os explicarán como mezclar Python + Falsk (framework para el desarrollo web con Python) + Angular.
+Repito que la idea es que integreis algo de Python en vuestro código y que si tenéis que hacer algún tipo de representación gráfica uséis la librería vista en clase.
