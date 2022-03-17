@@ -1,4 +1,4 @@
-I<a href="https://auth0.com/blog/using-python-flask-and-angular-to-build-modern-apps-part-1/" target="_blank"><img src="https://plataforma.josedomingo.org/pledin/cursos/python3/img/python.png" width="240" height="100" alt = "Integrando python en la web" /></a>
+I<a href="https://auth0.com/blog/using-python-flask-and-angular-to-build-modern-apps-part-1/" target="_blank"><img src="https://www.icog.es/cursos/wp-content/uploads/2020/09/phyton.png" width="240" height="100" alt = "Integrando python en la web" /></a>
 ***
 
 ## Requisitos funcionales
