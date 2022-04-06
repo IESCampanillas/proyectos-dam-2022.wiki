@@ -20,7 +20,7 @@ A continuación se especifican los requisitos mínimos que debe incluir la aplic
 * Autenticación de usuarios, preferiblemente con Firebase pero puede ser con otro sistema si se justifica convenientemente.
 
 De forma opcional, la aplicación puede incluir:
-* Uso de la cámara de fotos con Capacitor.
+* Uso de la cámara de fotos.
 * Consumo de APIs de terceros.
 * Otras funcionalidades que no se hayan visto en clase.
 * Geolocalización.
